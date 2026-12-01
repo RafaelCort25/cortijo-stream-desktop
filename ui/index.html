@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Cortijo Stream</title>
+  <style>
+    html, body { height: 100%; margin: 0; background: #08080b; color: #9c9caa;
+      font-family: "Segoe UI", system-ui, sans-serif; display: grid; place-items: center; }
+    .box { text-align: center; }
+    .bar { width: 160px; height: 3px; margin: 18px auto 0; border-radius: 2px;
+      background: linear-gradient(90deg, #e11d48, #7c3aed); animation: pulse 1.2s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+  </style>
+</head>
+<body>
+  <!-- Placeholder only: the window stays hidden until the sidecar announces its
+       URL, then navigates to it. This page exists so the build has a frontend. -->
+  <div class="box">
+    <p>Iniciando Cortijo Stream…</p>
+    <div class="bar"></div>
+  </div>
+</body>
+</html>

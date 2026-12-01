@@ -1,0 +1,16 @@
+{
+  "name": "cortijo-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cortijo Stream desktop shell: Tauri supervisor for the Node catalogue sidecar.",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "bundle": "node scripts/bundle-server.mjs",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.0",
+    "esbuild": "^0.28.2"
+  }
+}

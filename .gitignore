@@ -1,0 +1,17 @@
+﻿# Dependencias y artefactos de compilación (regenerables)
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/resources/
+build/
+
+# Datos locales: la biblioteca contiene URLs de terceros, no se publica
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Capturas y binarios de prueba
+_shots/
+*.exe
+*.msi
